@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="feaa0b08-3bab-4c5f-9c40-2294cf8630ac" name="Alterações" comment="">
+      <change beforePath="$PROJECT_DIR$/gerador-receitas/src/main/java/com/fatec/gerador_receitas/gerador_receitas/controller/ReceitaController.java" beforeDir="false" afterPath="$PROJECT_DIR$/gerador-receitas/src/main/java/com/fatec/gerador_receitas/gerador_receitas/controller/ReceitaController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gerador-receitas/src/main/java/com/fatec/gerador_receitas/gerador_receitas/service/GeminiService.java" beforeDir="false" afterPath="$PROJECT_DIR$/gerador-receitas/src/main/java/com/fatec/gerador_receitas/gerador_receitas/service/GeminiService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gerador-receitas/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/gerador-receitas/src/main/resources/application.properties" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 4
+}]]></component>
+  <component name="ProjectId" id="31r51RQmEtalp3WGwboM3KFHKH4" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "settings.editor.selected.configurable": "database.data.views.appearance"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Tarefa padrão">
+      <changelist id="feaa0b08-3bab-4c5f-9c40-2294cf8630ac" name="Alterações" comment="" />
+      <created>1756269136943</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1756269136943</updated>
+    </task>
+    <servers />
+  </component>
+</project>

@@ -21,14 +21,18 @@ public class GeminiService {
 
     @PostConstruct
     public void init() {
-        this.client = new Client(); // pega a chave da variável de ambiente
+        this.client = new Client(); // chave da variável de ambiente
     }
 
     private String buildPrompt(List<String> ingredients) {
         StringJoiner j = new StringJoiner(", ");
         ingredients.forEach(i -> j.add(i.trim()));
-        return "Você é um chef de cozinha. Crie UMA receita prática usando APENAS estes ingredientes se possível: " + j +
-               "\nResponda em português com: Título, Ingredientes (com quantidades) e Modo de Preparo em passos.";
+        return "Você é um chef. Crie UMA receita prática usando APENAS os seguintes ingredientes: " + j +
+               ". Se algum dos itens na lista não for um ingrediente de comida, responda APENAS 'Impossível gerar esta receita.' " +
+               "Caso contrário, responda com o seguinte formato exato: " +
+               "Nome da Receita: [NOME DA RECEITA]\n\n" +
+               "Ingredientes: [LISTA DE INGREDIENTES COM QUANTIDADES]\n" +
+               "Modo de Preparo: [PASSOS DO MODO DE PREPARO]";
     }
 
     public String suggest(List<String> ingredients) {

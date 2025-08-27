@@ -1,0 +1,219 @@
+
+:root {
+  --cor-fundo: #fbe8d0;
+  --cor-primaria: #f29b66;
+  --cor-secundaria: #007a8a;
+  --cor-secundaria-hover: #005e6a;
+  --cor-texto: #333333;
+  --cor-destaque: #e07b00;
+  --cor-fundo-card: #fff8f0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+/* ======= header ========================================================================================================= */
+header nav {
+  font-size: 5rem;
+
+  width: 50%;
+  max-width: 1000px;
+  min-width: 320px;
+  background-color: var(--cor-primaria);
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 12px 0;
+  border-radius: 20px;
+  z-index: 9999;
+  margin: auto;
+  margin-bottom: 50px;
+  margin-top: 20px;
+}
+
+header nav img {
+  height: 30px;
+}
+
+nav a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ======= index ================================================================================================================ */
+.home h1 {
+  text-align: center;
+  color: var(--cor-secundaria);
+  margin: 40px 0 20px;
+  font-size: 26px;
+}
+
+.ingredientes-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px auto;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.ingredientes-box img {
+  width: 180px;
+  height: auto;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.inputs input {
+  padding: 12px 16px;
+  border: 2px solid var(--cor-primaria);
+  border-radius: 25px;
+  width: 280px;
+  font-size: 14px;
+}
+
+#addInput {
+  align-self: center;
+  border-radius: 50%;
+  background-color: var(--cor-secundaria);
+  color: white;
+  font-size: 22px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  cursor: pointer;
+}
+
+#addInput:hover {
+  background-color: var(--cor-secundaria-hover);
+}
+
+#criarReceita {
+  display: block;
+  margin: 40px auto;
+  background-color: var(--cor-secundaria);
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+#criarReceita:hover {
+  background-color: var(--cor-secundaria-hover);
+}
+
+/* ======= receita ================================================================================================== */
+.receita {
+  max-width: 700px;
+  margin: 40px auto;
+  background-color: var(--cor-fundo-card);
+  border: 2px solid var(--cor-primaria);
+  border-radius: 12px;
+  padding: 30px;
+}
+
+.receita h1 {
+  color: var(--cor-secundaria);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#receitaDetalhe h2 {
+  color: var(--cor-destaque);
+  margin-bottom: 15px;
+}
+
+#receitaDetalhe h3 {
+  color: var(--cor-texto);
+  margin-top: 20px;
+}
+
+#receitaDetalhe ul, #receitaDetalhe ol {
+  margin: 10px 0 20px 20px;
+}
+
+#receitaDetalhe li {
+  margin-bottom: 6px;
+}
+
+/* ======= minhas receitas ==================================================================================================================================================================================================== */
+.receitas-lista h1 {
+  text-align: center;
+  color: var(--cor-secundaria);
+  margin: 30px 0;
+}
+
+#listaReceitas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+  padding: 20px 40px 60px;
+}
+
+.card {
+  background-color: white;
+  border: 2px solid var(--cor-primaria);
+  border-radius: 12px;
+  padding: 20px;
+  min-height: 100px;
+  position: relative;
+  font-weight: bold;
+  color: var(--cor-texto);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.card h2 {
+  font-size: 1.3rem;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.card button {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background-color: var(--cor-secundaria);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.card button img {
+  width: 20px;
+}
+
+.card button:hover {
+  background-color: var(--cor-secundaria-hover);
+}
